@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora de Frete & Painel Administrativo",
+  "description": "Plataforma completa de cálculo automático de frete com taxas dinâmicas, emissão e download instantâneo de orçamentos em PDF, painel administrativo com controle de taxas em tempo real, gestão de localidades e relatórios detalhados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
